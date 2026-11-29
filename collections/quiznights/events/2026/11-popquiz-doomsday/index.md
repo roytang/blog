@@ -21,7 +21,7 @@ Round breakdown:
 
 1. 616/Avengers - 4pts x2 for power-up
 2. Marvel TV - 4pts
-3. Fantastic Four - 8pts + 7 for gamble
+3. Fantastic Four - 8pts + 7 for successful gamble (Lee and Kirby)
 4. Comic Panels to Screen (Identify which film/tv the comic panel was recreated in, and what original comic series it came from) - 15pts
 5. X-Men - 9pts
 6. Villains - 8pts
