@@ -225,3 +225,8 @@ img.attachment, video.attachment {
 .logs td:nth-child(3) {
     word-break: break-word;
 }
+
+td.pastdue {
+    color: red;
+    font-weight: bold;
+}
