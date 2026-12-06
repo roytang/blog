@@ -20,7 +20,7 @@ Early in the week, the trial of former PH president Duterte for Crimes against H
 
 Then now-returned NVidia CEO Jensen Huang had to face grilling from US lawmakers in multiple hearings about the NVidia corruption and espionage scandals.. I heard many of his responses were in the vein of "I Don't Know/I Don't Recall".
 
-Then last Friday, current PH VP Duterte the younger took the stand at her own impeachment hearing. Now, all my legal knowledge comes from lawyer shows, but even if I know you don't have the defendant take the stand if the prosection doesn't have a case! Mirroring Mr NVidia, a lot of her responses to cross revolved around not knowing or not remembering details.
+Then last Friday, current PH VP Duterte the younger took the stand at her own impeachment hearing. Now, all my legal knowledge comes from lawyer shows, but even I know that you don't have the defendant take the stand if the prosection doesn't have a case! Mirroring Mr NVidia, a lot of her responses to cross revolved around not knowing or not remembering details.
 
 Meanwhile, the world of cybersecurity is on alert once again. This time, one of the fundamental principles of online security -- encryption -- is under threat. Multiple tech companies and the US government have come out with warnings urging a speedier upgrade to post-quantum cryptography methods, heavily implying that existing "good enough" encryption methods may have been weakened. We have no details.
 
