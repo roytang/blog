@@ -1,7 +1,10 @@
 ---
-date: 2026-12-06T14:15:10+08:00
+date: 2026-12-06 06:15:10
 dontinlinephotos: true
 steps: 54924
+syndicated:
+- type: mastodon
+  url: https://indieweb.social/users/roytang/statuses/117741541611031652
 tags:
 - weeknotes
 title: Weeknotes 2026-12-06
