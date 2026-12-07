@@ -1,11 +1,13 @@
 ---
-title: "Network Effect"
-date: 2026-12-07T13:19:18+08:00
+date: 2026-12-07 05:19:18
 reviews:
 - media: books
   rating: 4.5
   title: Network Effect by Wells, Martha
   year: 2020
+syndicated:
+- type: mastodon
+  url: https://indieweb.social/users/roytang/statuses/117744334458003456
 tags:
 - books
 - murderbotdiaries
@@ -22,4 +24,3 @@ Last year when I read [Artifical Condition](/2025/10/artificial-condition/) (boo
 This novel expands the world-building in the universe a bit. We get more details about how space exploration and colonization worked prior to the Corporation Rim, and there's even mutants and spooky aliens!! The adventure gets fairly complicated and along the way Murderbot makes new allies who may lead the way to further adventures down the line. I think I enjoyed this story more than the first arc, but that's not fair because this one didn't have to bear the bulk of the worldbuilding!
 
 There's already 2 more books published in this series, but I think I'm stopping here for now and might try to watch the TV adaptation first (currently only with one season), if only so the visual of Murderbot in my head gets a "canon" appearance.
-
