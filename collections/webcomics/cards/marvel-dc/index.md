@@ -109,6 +109,8 @@ toc: true
 
 Hannah Blumenreich has more Spider-related comics but they seem to have been scrubbed from the internet, possibly because [she started doing official Marvel work](https://www.marvel.com/comics/creators/13024/hannah_blumenreich)? Her Spidey-Zine is [archived over on the wayback machine](https://web.archive.org/web/20170710115056/http://www.hannahblumenreich.com/spidey-zine/widedrhhzzyf65hk1e41d3uzmmbunq).
 
+Edit Dec 2026: Looks like the Spidey-Zine is back online at her new website at https://hannah-vardit.com/Spidey-Zine (did she change her name?). She also has a lot of other nice comics on there.
+
 ### Bugs Bunny and Thanos
 
 <time id="179955346840">[2018-11-10 16:14] </time> <p><a href="http://vampiricyoshi.tumblr.com/post/173722099773/neilnevins-neilnevins-bugs-bunny-could" class="tumblr_blog">vampiricyoshi</a>:</p>
