@@ -29,6 +29,8 @@ Round breakdown:
 
 Despite only finishing second place, we still won a GC and some merch (I took home a Lego Iron Man keychain and an Avengers keychain) and more importantly tickets to Avengers Doomsday! (Date and venue TBA). I did want to win those tickets (even though I am already booked for a later date), so it's still kind of a win I guess.
 
+[Results Post](https://www.facebook.com/PopQuizPH/posts/2080151912801709)
+
 I will include in this post some notes I made after the trivia that future me might want to dwell on unnecessarily lol:
 
 ```
