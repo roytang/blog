@@ -63,7 +63,6 @@ I did not watch a lot this week.
         - **Final Fantasy Resonance** on Steam Deck. Currently in post-game, there's lots of stuff to do and battles to fight!
         - **Tales of Xillia 2** on RPCS3. NG+ run is around halfway through the main story I think.
         - **Super Mario Galaxy 2** on the Nintendo Switch. I'm currently at 117 stars, gaining only 1 star over the past week, so progress is becoming even slower lol.
-    - Started:
         - **Resident Evil: Requiem** on PS5. I told myself I would take this one slowly, but once the game opened up a bit I got into it a bit more and have been playing a bunch. I think I am maybe halfway through the game? Leon went back to Raccoon City!
 
 ### Links of Interest

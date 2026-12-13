@@ -68,7 +68,6 @@ I only watched Youtube nonsense this week!
         - **Final Fantasy Resonance** on Steam Deck. Still in post-game.
         - **Tales of Xillia 2** on RPCS3. Still in NG+.
         - **Super Mario Galaxy 2** on the Nintendo Switch. I'm currently at 119 stars, one regular star remains, but it's super annoying!! 
-    - Started:
         - **Resident Evil: Requiem** on PS5. Proceeding apace!
 
 ### Links of Interest
