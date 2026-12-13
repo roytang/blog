@@ -20,6 +20,8 @@ The Game Awards were this past week. As usual I was underwhelmed by most of the 
 
 ### My Week
 
+This week I walked 67,530 steps. A good amount, and brings me to a record total for the year! The weather was also pretty nice. Still a bit hot during the midday and not as cool as the previous week.
+
 I thought this week would be chill but there were some surprises.
 
 Last Wednesday we attended a quiz night I originally wasn't planning to attend. [It did not go well](/collections/quiznights/12-popquiz-wrapped/).
@@ -35,9 +37,11 @@ Yesterday, we had to bring Patient#1 to the ER. It turned out to be a bit of an 
 
 #### Reading
 
-- Books: Finished a book! I will write a review this coming week.
-- Comics: Now that I have subbed to the new Marvel Comics app, I started reading a new classic series: Defenders! Also still trying to catch up with current ongoings.
-- Feed reader backlog: Feed reader is at 531 unread items as of this writing, around the same as last week.
+Not a lot to report here today.
+
+- Books: Haven't started any new ones yet.
+- Comics: Still trying to catch up with current ongoings.
+- Feed reader backlog: Feed reader is at 573 unread items as of this writing, a bit higher than last week.
 
 #### Watching
 
