@@ -10,6 +10,9 @@ resources:
   title: 'Ultimates v3 #16 cover'
 - src: UXM 135 01.jpg
   title: 'Uncanny X-Men v1 #135 cover'
+syndicated:
+- type: mastodon
+  url: https://indieweb.social/users/roytang/statuses/117802046878047557
 tags:
 - comics
 - comicbooks
