@@ -74,7 +74,7 @@ reviews:
   hashtag: incredible-hulk-1962-1969-379-issues
 - media: comics
   title: New Mutants
-  year: 1983has
+  year: 1983
   hashtag: new-mutants-1983-1991-100-issues
 - date: 1992-12-31
   media: comics
