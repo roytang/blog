@@ -3,8 +3,11 @@ date: 2026-12-20 06:25:46
 dontinlinephotos: true
 resources:
 - src: 20261213_150629.jpg
-  title: 'The goods included in the QC Christmas package'
+  title: The goods included in the QC Christmas package
 steps: 64077
+syndicated:
+- type: mastodon
+  url: https://indieweb.social/users/roytang/statuses/117817992293131343
 tags:
 - weeknotes
 title: Weeknotes 2026-12-20
