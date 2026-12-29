@@ -1,7 +1,10 @@
 ---
-date: 2026-12-27T14:40:08+08:00
+date: 2026-12-27 06:40:08
 dontinlinephotos: true
 steps: 62737
+syndicated:
+- type: mastodon
+  url: https://indieweb.social/users/roytang/statuses/117857332828674935
 tags:
 - weeknotes
 title: Weeknotes 2026-12-27 Season Finale
