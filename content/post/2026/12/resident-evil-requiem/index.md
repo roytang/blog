@@ -15,7 +15,7 @@ tags:
 - gaming
 - games
 - ps5
-- marvel
+- residentevil
 title: Resident Evil Requiem (PS5)
 toc: true
 ---
