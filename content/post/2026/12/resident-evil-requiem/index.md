@@ -1,19 +1,22 @@
 ---
-date: 2026-12-29T20:10:40+08:00
+date: 2026-12-29 12:10:40
 dontinlinephotos: true
 reviews:
 - description: ''
   media: games
   platform: ps5
-  rating: 5.0
-  title: 'Resident Evil Requiem'
   playtime: 44.0
+  rating: 5.0
+  title: Resident Evil Requiem
+syndicated:
+- type: mastodon
+  url: https://indieweb.social/users/roytang/statuses/117871688160725056
 tags:
 - gaming
 - games
 - ps5
 - marvel
-title: 'Resident Evil Requiem (PS5)'
+title: Resident Evil Requiem (PS5)
 toc: true
 ---
 
