@@ -1,6 +1,5 @@
 ---
-title: "Super Mario Galaxy 2 (Switch)"
-date: 2026-12-30T23:10:56+08:00
+date: 2026-12-30 15:10:56
 reviews:
 - description: ''
   media: games
@@ -8,11 +7,15 @@ reviews:
   playtime: 55.0
   rating: 5.0
   title: Super Mario Galaxy 2
+syndicated:
+- type: mastodon
+  url: https://indieweb.social/users/roytang/statuses/117876976548064998
 tags:
 - gaming
 - games
 - nintendoswitch
 - mario
+title: Super Mario Galaxy 2 (Switch)
 toc: true
 ---
 
