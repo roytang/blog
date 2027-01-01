@@ -598,7 +598,7 @@ Since this was taking place in an MCU-adjacent timeline, I was initially thinkin
 
 One advantage of having a Spider-Man series instead of a movie is that there's a lot more time to focus on more street-level stories and characters and develop them, and this series takes full advantage, introducing a bunch of characters that would have been much harder to introduce in a 2-hour movie. There are so many fun pulls and deep cuts here! I especially appreciate all of this since [I spent the last couple of months reading A LOT of Spider-Man](/2025/03/cmr-spider-man/).
 
-The animation style and character design is a bit goofy (kinda reminds me of [Dungeons of Hinterberg](http://localhost:8000/2025/02/hinterberg/) actually) but Spider-Man looks so good in motion. Hopefully season 2 doesn't take too long to come out!
+The animation style and character design is a bit goofy (kinda reminds me of [Dungeons of Hinterberg](/2025/02/hinterberg/) actually) but Spider-Man looks so good in motion. Hopefully season 2 doesn't take too long to come out!
 
 ### What Next
 
