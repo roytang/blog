@@ -1,5 +1,5 @@
 ---
-date: 2027-01-01 13:43:45+08:00
+date: 2027-01-01 05:43:45
 dontinlinephotos: true
 resources:
 - src: toy-story-5-2026.jpg
@@ -110,6 +110,8 @@ syndicated:
   url: https://letterboxd.com/hungryroy/film/avengers-endgame/
 - type: letterboxd
   url: https://letterboxd.com/hungryroy/film/the-super-mario-galaxy-movie/
+- type: mastodon
+  url: https://indieweb.social/users/roytang/statuses/117885809859558628
 tags:
 - movies
 - tv
@@ -326,4 +328,3 @@ I normally include this part in my [yearnotes](/tags/yearnotes/), but since I am
             - [The Pitt S2 (2026)](/2026/05/movies-tv-mar-apr-2026/#the-pitt-s2)
             - [Spider-Noir (2026)](/2026/07/movies-tv-may-jun-2026/#spider-noir)
             - [A Knight of the Seven Kingdoms S1 (2026)](/2027/01/movies-tv-nov-dec-2026-recap/#a-knight-of-the-seven-kingdoms-s1)
-
