@@ -146,6 +146,20 @@ Sony had a recap for the year, but they only covered up to mid-December (so it d
 
 {{< photos snap >}}
 
+### Misc
+
+#### Battle.net
+
+I haven't actually played any Blizzard games this year, but Blizzard did launch a site for ["timewalking"](https://timewalking.blizzard.com/) to celebrate 30 years of Battle.net. I was hoping they might have some stats from my time playing Warcraft III online back in the day, or at the very least my time in Starcraft II which was more recent, but their stats were limited to World of Warcraft and Hearthstone, and the stats weren't even very interesting. Very disappointed.
+
+{{< photos battle >}}
+
+#### NYT Year in Games
+
+I cancelled my NYT Games subscription a while back when it was up for renewal (got tired of trying to keep up with it), but I still got some stats so that's nice.
+
+{{< photos nyt >}}
+
 #### Twitch
 
 (Not really a gaming platform, but seemed tangentially relevant)
