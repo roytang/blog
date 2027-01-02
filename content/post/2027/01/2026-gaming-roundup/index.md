@@ -1,6 +1,9 @@
 ---
-date: 2027-01-02T13:57:57+08:00
+date: 2027-01-02 05:57:57
 dontinlinephotos: true
+syndicated:
+- type: mastodon
+  url: https://indieweb.social/users/roytang/statuses/117892637512777733
 tags:
 - gaming
 - yearnotes
