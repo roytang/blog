@@ -8,6 +8,7 @@ tags:
 - gaming
 - '2025'
 - yearnotes
+- gaming-roundup
 title: My 2025 Gaming Roundup
 toc: true
 ---

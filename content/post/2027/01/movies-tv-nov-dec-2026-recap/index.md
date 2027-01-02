@@ -115,6 +115,7 @@ tags:
 - tv
 - yearnotes
 - watching-lately
+- '2026'
 title: Movies / TV - November & December + 2026 Recap
 toc: true
 ---

@@ -16,6 +16,7 @@ tags:
 - gaming
 - yearnotes
 - '2024'
+- gaming-roundup
 title: My 2024 Gaming Roundup
 toc: true
 ---
