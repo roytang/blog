@@ -8,14 +8,13 @@ tags:
 - '2026'
 title: My 2026 Gaming Roundup
 toc: true
-draft: true
 ---
 
 This is my personal 2026 gaming roundup! Previously: [my 2025 gaming roundup](/2026/01/2025-gaming-roundup/).
 
 ### Overall
 
-- Games "finished" (story/campaign completed OR achievement complete OR played a bunch of multiplayer on): 12, down from 15 last year.
+- Games "finished" (story/campaign completed OR achievement complete OR played a bunch of multiplayer on): 12, down from 15 in 2025.
     - I have some leftover ongoings that are actually in the post-game already so I finished them in 2026, but since I am planning to do completion they will be reviewed and will be included in next year's count instead. 
     - By genre: 5 RPGs, 3 platformers, a fighting game, and 3 action/adventure games
     - By platform: 
@@ -23,16 +22,16 @@ This is my personal 2026 gaming roundup! Previously: [my 2025 gaming roundup](/2
         - 2 on PS3 (!!)
         - 4 on PS5 (!)
         - 5 on Steam
-    - Only 2 indie games this year, down from 8 last year!
+    - Only 2 indie games this year, down from 8 in 2025!
     - [The list](/lists/media/games/#2026). See the games per platform below.
 - Overall a pretty good year for gaming for me:
     - I managed to play some games on my PS3. Sadly, it seems to be dead (still need to check if I can do anything about that).
     - I was lent a PS5 and got to play some newer games on there!
     - I also put in some time on the Switch!
-    - I think I finished less games this year because I no longer have Game Pass. Despite that, I had more variation this year in terms of platforms.
+    - I think I finished less games in 2026 because I no longer have Game Pass. Despite that, I had more variation this year in terms of platforms and genres played.
     - I also did a dive into my Steam library to try to play through some older games, and I got a lot of playtime in some of them, but did not end up finishing them. More on that below.
     - Managed to knock a game off the "older releases I want to play" list from [the 2026 checklist](/2026/01/2026-checklist/#games), and another one is in-progress.
-- My total overall gaming time is around 20% higher than last year (estimated)!
+- My total overall gaming time is around 20% higher than 2025 (estimated)!
 - My favorite games I played this year:
     - [Witcher 3: The Wild Hunt GOTY Edition (steam)](/2026/02/witcher3/): Finally compleetd the DLCs!
     - [Tales of Xillia (Platinum) (ps3)](/2026/08/tales-of-xillia/): Continued a saved from 2014 and got the platinum!!
@@ -143,7 +142,7 @@ Sony had a recap for the year, but they only covered up to mid-December (so it d
         - [Reality Fracture](/2026/11/mtg-fra/)        
     - A bit of a mixed year for MTG. Reality Fracture was the best set of the year, but Lorwyn and Strixhaven were pretty good as well. The UB sets were a bit more problematic, I think mostly because two of them were small sets. Plus, the seven set release cadence for the year felt a bit brutal, hopefully 2027 will be more chill.
 - [Eternal](/tags/eternalcardgame): (38.27 hours played on Steam) I finished the Steam achievements for this late in 2025, but I think I kept playing for a few months into 2026 because I wanted to try to get some of the in-game achievements that weren't on Steam.
-- [Marvel Snap](/tags/marvelsnap): (36.3 hours played on Steam) I quit this last year, but they added a new draft format this year, so I came back and play when that's available. The playtime doesn't include time spent on mobile. Also, I have some stats for some of my active seasons and draft seasons:
+- [Marvel Snap](/tags/marvelsnap): (36.3 hours played on Steam) I quit this in late 2025, but they added a new draft format in 2026, so I came back and play when that's available. The playtime doesn't include time spent on mobile. Also, I have some stats for some of my active seasons and draft seasons:
 
 {{< photos snap >}}
 
@@ -152,7 +151,7 @@ Sony had a recap for the year, but they only covered up to mid-December (so it d
 (Not really a gaming platform, but seemed tangentially relevant)
 
 - I only streamed twice this year. Once for [Magic Arena drafting](https://www.youtube.com/watch?v=F-pVUhe_xgQ&t=1812s), and once for [Marvel Snap drafting](https://www.youtube.com/watch?v=5ot7e3mw1I4&t=1883s)
-- currently at 39 followers, surprisingly up from 38 last year. You can follow me on https://www.twitch.tv/twitchyroy if you like.
+- currently at 39 followers, surprisingly up from 38 in 2025. You can follow me on https://www.twitch.tv/twitchyroy if you like.
 - 46 hours watched, on 12 separate days
 
 Here are my Twitch recap stats:
@@ -161,4 +160,4 @@ Here are my Twitch recap stats:
 
 ### Summary
 
-Overall 2026 was a good year for gaming for me. While I still went for finishing games and completion as much as I could I also managed to spend some time diving into older games in my backlog, yet still managed to play some newer games as well. I am hoping to play even more older games in my library in 2027 as well!
+Overall 2026 was a good year for gaming for me. While I still went for finishing games and completion as much as I could I also managed to spend some time diving into older games in my backlog, yet still managed to play some newer games as well. I am hoping to play even more older games in my library in 2027 as well! I might write a bit more about that in next week's checklist post.
